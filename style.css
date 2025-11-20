@@ -1,0 +1,135 @@
+body {
+  background-color: rgb(200, 200 , 200);
+  color: black;
+  font-family: "Public Sans", sans-serif;
+
+}
+
+
+
+h1 {
+  color: darkblue;
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 500;
+  font-size:40px;
+  
+}
+
+h2 {
+
+  color: darkblue;
+  font-family: "Special Gothic Expanded One", sans-serif;	
+  font-weight: 100;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+
+
+a {text-decoration:none ;
+
+
+
+}
+
+ul li {
+    list-style: none !important;
+}
+
+ul {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+.container {width: 700px;
+    margin: 50px auto;
+    text-align: center;
+    width: 600px
+
+     }
+
+@media (max-width: 600px){
+width: 500px;
+margin: 20px auto;
+padding: 20px;
+}
+
+.card-white {
+    background: white;
+    padding: 60px 60px;
+    margin-bottom: 90px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,1);
+    border-radius: 5px;
+
+}
+
+.btn-blue {
+  background: darkblue;
+
+  padding: 10px;
+  border-radius: 4px;
+  color: white;  } 
+
+
+
+
+.img-circle {
+
+width: 200px;
+height: 200px;
+  margin-bottom: 0px;
+  border-radius: 50%;
+}
+
+.btn-blue:hover {
+
+  background-color: skyblue ;
+  color: white;
+}
+
+.list-inline li {
+display: inline;
+padding: 5px;
+
+}
+
+#introduction h1 {
+
+   margin-top: 10px}
+
+
+#introduction p {
+
+margin-bottom: 70px;
+margin-top: 30px;
+}
+
+
+#sports h2{
+margin-top: 20px;
+
+}
+
+
+.white-square{
+
+  background-color: ghostwhite;
+ padding-top: 1px;
+ padding-bottom: 10px;
+ border-radius: 4px;
+ box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+ margin: 20px 0px;  
+}
+
+
+.card-text{
+ padding-left: 70px;
+ padding-right: 70px;
+
+}
+
+.list-inline i{
+
+ font-size: 30px;
+
+}
